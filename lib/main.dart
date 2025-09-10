@@ -1,3 +1,4 @@
+import 'MyClass/Appliance.dart';
 import 'MyClass/Book.dart';
 import 'MyClass/Employee.dart';
 
@@ -22,4 +23,14 @@ main() {
   manager.details();
   Developer developer = Developer("S.M Iqbal", 50000, "Flutter");
   developer.details();
+
+  print("\########## ===== 3.Create Appliance ====== ##########");
+
+  Appliance fan = Fan();
+  Appliance light = Light();
+
+  fan.turnOn();
+  fan.turnOff();
+  light.turnOn();
+  light.turnOff();
 }
