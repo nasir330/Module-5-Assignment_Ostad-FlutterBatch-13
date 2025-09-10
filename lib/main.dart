@@ -1,4 +1,5 @@
 import 'MyClass/Book.dart';
+import 'MyClass/Employee.dart';
 
 main() {
   print("\n########## ===== 1.Create a Book ====== ##########");
@@ -15,4 +16,10 @@ main() {
     "Regular Price: ${book2.price}\n"
     "Discount price: ${book2.discountedPrice(15)}\n",
   );
+
+  print("\########## ===== 2.Create Employee ====== ##########");
+  Manager manager = Manager("A.K Khalid", 75000, "IT");
+  manager.details();
+  Developer developer = Developer("S.M Iqbal", 50000, "Flutter");
+  developer.details();
 }
